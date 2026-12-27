@@ -8,19 +8,19 @@
 	path = vendor/addyosmani-agent-skills
 	url = https://github.com/addyosmani/agent-skills.git
 	shallow = true
-	pinned-tag = 0.6.16
+	pinned-tag = 0.6.21
 	tag-prefix =
 [submodule "vendor/yomiyasu"]
 	path = vendor/yomiyasu
 	url = https://github.com/nanaism/yomiyasu.git
 	shallow = true
-	pinned-tag = v3.1.0
+	pinned-tag = v3.6.1
 	tag-prefix = v
 [submodule "vendor/context7"]
 	path = vendor/context7
 	url = https://github.com/upstash/context7.git
 	shallow = true
-	pinned-tag = mcpb-v4.7.0
+	pinned-tag = mcpb-v4.9.20
 	tag-prefix = mcpb-v
 [submodule "vendor/ai-agent-skills"]
 	path = vendor/ai-agent-skills
@@ -32,5 +32,5 @@
 	path = vendor/mfg-kaizen-skills
 	url = https://github.com/yutut-app/mfg-kaizen-skills.git
 	shallow = true
-	pinned-tag = v1.11.0
+	pinned-tag = v1.13.0
 	tag-prefix = v
