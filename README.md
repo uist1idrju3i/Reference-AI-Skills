@@ -69,9 +69,9 @@ tests/                          検査器・通知処理・CRC引用データの
 | [`handoff`](.agents/skills/handoff/SKILL.md) | 外部 | mattpocock/skills v1.3.2 | MIT | 次の担当へ前提と残件を渡す |
 | [`research`](.agents/skills/research/SKILL.md) | 外部 | mattpocock/skills v1.3.2 | MIT | 一次資料を調べ根拠を記録する |
 | [`prototype`](.agents/skills/prototype/SKILL.md) | 外部 | mattpocock/skills v1.3.2 | MIT | 捨てられる試作で問いに答える |
-| [`source-driven-development`](.agents/skills/source-driven-development/SKILL.md) | 外部 | addyosmani/agent-skills 0.6.16 | MIT | 対象版の公式資料に沿って実装する |
-| [`yomiyasu`](.agents/skills/yomiyasu/SKILL.md) | 外部 | nanaism/yomiyasu v3.1.0 | MIT、Unicode-3.0（同梱データ） | 意味を保って日本語を推敲する |
-| [`context7-mcp`](.agents/skills/context7-mcp/SKILL.md) | 外部 | upstash/context7 mcpb-v4.7.0 | MIT | 対象版のライブラリ資料を取得する |
+| [`source-driven-development`](.agents/skills/source-driven-development/SKILL.md) | 外部 | addyosmani/agent-skills 0.6.21 | MIT | 対象版の公式資料に沿って実装する |
+| [`yomiyasu`](.agents/skills/yomiyasu/SKILL.md) | 外部 | nanaism/yomiyasu v3.6.1 | MIT、Unicode-3.0（同梱データ） | 意味を保って日本語を推敲する |
+| [`context7-mcp`](.agents/skills/context7-mcp/SKILL.md) | 外部 | upstash/context7 mcpb-v4.9.20 | MIT | 対象版のライブラリ資料を取得する |
 | [`analytical-thinking`](.agents/skills/analytical-thinking/SKILL.md) | 外部 | ysskrishna/ai-agent-skills v1.5.4 | MIT | 要因と仮説を分解して分析する |
 | [`creative-thinking`](.agents/skills/creative-thinking/SKILL.md) | 外部 | ysskrishna/ai-agent-skills v1.5.4 | MIT | 多様な案を出して組み合わせる |
 | [`critical-thinking`](.agents/skills/critical-thinking/SKILL.md) | 外部 | ysskrishna/ai-agent-skills v1.5.4 | MIT | 主張と根拠の弱点を検討する |
@@ -89,7 +89,7 @@ tests/                          検査器・通知処理・CRC引用データの
 | [`systems-thinking`](.agents/skills/systems-thinking/SKILL.md) | 外部 | ysskrishna/ai-agent-skills v1.5.4 | MIT | 相互作用と循環から問題を捉える |
 | [`thinking-method-selector`](.agents/skills/thinking-method-selector/SKILL.md) | 外部 | ysskrishna/ai-agent-skills v1.5.4 | MIT | 問いに合う思考法を選んで使う |
 | [`tradeoff-analysis`](.agents/skills/tradeoff-analysis/SKILL.md) | 外部 | ysskrishna/ai-agent-skills v1.5.4 | MIT | 評価軸と感度から選択肢を比較する |
-| [`mfg-improvement-frameworks`](.agents/skills/mfg-improvement-frameworks/SKILL.md) | 外部 | yutut-app/mfg-kaizen-skills v1.11.0 | 不明（LICENSEなし、転載・再配布の許諾未確認） | 品質改善の手法と根拠を整理する |
+| [`mfg-improvement-frameworks`](.agents/skills/mfg-improvement-frameworks/SKILL.md) | 外部 | yutut-app/mfg-kaizen-skills v1.13.0 | 不明（LICENSEなし、転載・再配布の許諾未確認） | 品質改善の手法と根拠を整理する |
 
 ## 外部スキルの前提と注意
 
